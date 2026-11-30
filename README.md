@@ -46,6 +46,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 ### Website
 
+* [Blokbay Crypto Payments](https://github.com/blokbay/odoo-crypto-payments) - Payment provider for Odoo 17 and 18 eCommerce that accepts USDT, USDC, ETH, BTC and SOL, paid directly to the merchant's own wallet.
 * [MercadoPago](https://github.com/ctmil/payment_mercadopago) - MercadoPago payment module for Odoo e-commerce, it works in all countries.
 
 ### Sales
