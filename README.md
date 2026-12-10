@@ -89,6 +89,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [Kodoo](https://github.com/chermed/kodoo) - Terminal UI for Odoo
 * [go-odoo](https://github.com/skilld-labs/go-odoo) - Golang wrapper for Odoo API
 * [Zenoo RPC](https://github.com/tuanle96/zenoo-rpc) - A modern async Python library for Odoo with type safety, intelligent caching, AI integration, and 600x+ performance improvements.
+* [odoo-central-bank-rates](https://github.com/AllRates-Today/odoo-central-bank-rates) - Official central bank and tax authority exchange rates as a provider for Odoo 17 automatic currency rates and the OCA `currency_rate_update` module.
 
 ## Resources
 
