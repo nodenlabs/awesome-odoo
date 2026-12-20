@@ -46,11 +46,14 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 ### Website
 
+* [Blokbay Crypto Payments](https://github.com/blokbay/odoo-crypto-payments) - Payment provider for Odoo 17 and 18 eCommerce that accepts USDT, USDC, ETH, BTC and SOL, paid directly to the merchant's own wallet.
 * [MercadoPago](https://github.com/ctmil/payment_mercadopago) - MercadoPago payment module for Odoo e-commerce, it works in all countries.
+- [payment_oxpay](https://github.com/Oxchanger/oxpay-odoo) - Open-source MIT crypto payment provider for Odoo 17/18 eCommerce (USDT, USDC, TON, SOL, BTC) with HMAC-SHA256 webhooks.
 
 ### Sales
 
 * [MercadoLibre](https://github.com/ctmil/meli_oerp) - Module synchronize MercadoLibre with Odoo
+* [Tarvyx](https://tarvyx.com/odoo-order-automation) - Reads B2B orders from email, PDF and chat messages and creates them in Odoo as draft quotations for a person to review.
 
 <!-- ## Finance -->
 
@@ -73,6 +76,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 ### Cloud Platform
 
 * [odoo-saas-tools](https://github.com/it-projects-llc/odoo-saas-tools)  & [saas-addons](https://github.com/it-projects-llc/saas-addons) - Create your own SaaS business. Sale & Manage odoo database
+* [Alplink](https://alplink.eu/managed-odoo/) - Managed Odoo Community hosting on a virtual machine of its own in Germany or Finland, at a flat monthly price for any number of users.
 
 ### DevOps
 
@@ -90,6 +94,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [go-odoo](https://github.com/skilld-labs/go-odoo) - Golang wrapper for Odoo API
 * [Zenoo RPC](https://github.com/tuanle96/zenoo-rpc) - A modern async Python library for Odoo with type safety, intelligent caching, AI integration, and 600x+ performance improvements.
 * [odoo-central-bank-rates](https://github.com/AllRates-Today/odoo-central-bank-rates) - Official central bank and tax authority exchange rates as a provider for Odoo 17 automatic currency rates and the OCA `currency_rate_update` module.
+* [Kit External ID Check](https://kit.chcbz.net/tools/odoo-external-id-model-scope-review/) - Compares import references with a pasted target registry to flag ambiguous external IDs and model mismatches.
 
 ## Resources
 
