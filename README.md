@@ -47,6 +47,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 ### Website
 
 * [MercadoPago](https://github.com/ctmil/payment_mercadopago) - MercadoPago payment module for Odoo e-commerce, it works in all countries.
+- [payment_oxpay](https://github.com/Oxchanger/oxpay-odoo) - Open-source MIT crypto payment provider for Odoo 17/18 eCommerce (USDT, USDC, TON, SOL, BTC) with HMAC-SHA256 webhooks.
 
 ### Sales
 
