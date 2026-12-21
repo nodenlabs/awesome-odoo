@@ -90,6 +90,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [OCA Queue](https://github.com/OCA/queue) - Asynchronous job queue, batch jobs and scheduled queue jobs.
 * [Odoo celery](https://github.com/novacode-nl/odoo-celery) - Connect Odoo (API) with Celery (Distributed Task Queue)
 * [backup.sh](https://medium.com/@josehbez/simple-cli-odoo-backup-60d91bc3b9ec) - Bash script that uses the default URL /web/database/backup to generate backups.
+* [ExportFerry Filestore Exercise](https://exportferry.com/odoo-vendor-bill-pdfs/find-odoo-attachment-in-filestore) - Traces vendor bill PDFs from `ir_attachment` to a sample filestore and illustrates a missing file.
 * [Kodoo](https://github.com/chermed/kodoo) - Terminal UI for Odoo
 * [go-odoo](https://github.com/skilld-labs/go-odoo) - Golang wrapper for Odoo API
 * [Zenoo RPC](https://github.com/tuanle96/zenoo-rpc) - A modern async Python library for Odoo with type safety, intelligent caching, AI integration, and 600x+ performance improvements.
