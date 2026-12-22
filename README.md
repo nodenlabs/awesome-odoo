@@ -49,6 +49,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [Blokbay Crypto Payments](https://github.com/blokbay/odoo-crypto-payments) - Payment provider for Odoo 17 and 18 eCommerce that accepts USDT, USDC, ETH, BTC and SOL, paid directly to the merchant's own wallet.
 * [MercadoPago](https://github.com/ctmil/payment_mercadopago) - MercadoPago payment module for Odoo e-commerce, it works in all countries.
 - [payment_oxpay](https://github.com/Oxchanger/oxpay-odoo) - Open-source MIT crypto payment provider for Odoo 17/18 eCommerce (USDT, USDC, TON, SOL, BTC) with HMAC-SHA256 webhooks.
+- [Plandalf for Odoo](https://github.com/plandalf/plandalf-odoo) - LGPL-3 website blocks for Odoo 18 to 20 that add a buy button, a checkout or a countdown timer to a page. Sales run through a Plandalf account, separately from Odoo orders.
 
 ### Sales
 
