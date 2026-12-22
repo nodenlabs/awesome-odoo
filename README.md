@@ -54,6 +54,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 * [MercadoLibre](https://github.com/ctmil/meli_oerp) - Module synchronize MercadoLibre with Odoo
 * [Tarvyx](https://tarvyx.com/odoo-order-automation) - Reads B2B orders from email, PDF and chat messages and creates them in Odoo as draft quotations for a person to review.
+* [Sales Region Map](https://apps.odoo.com/apps/modules/19.0/sales_region_map) - Paid module for Odoo 18, 19 and 20 that colors a map by state, province or country using the data and filters of Sales Analysis.
 
 <!-- ## Finance -->
 
