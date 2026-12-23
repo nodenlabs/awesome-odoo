@@ -77,6 +77,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 * [odoo-saas-tools](https://github.com/it-projects-llc/odoo-saas-tools)  & [saas-addons](https://github.com/it-projects-llc/saas-addons) - Create your own SaaS business. Sale & Manage odoo database
 * [Alplink](https://alplink.eu/managed-odoo/) - Managed Odoo Community hosting on a virtual machine of its own in Germany or Finland, at a flat monthly price for any number of users.
+* [Forgia](https://forgiash.com/en/) - Open source (AGPL-3.0), self-hosted platform that builds production, staging and development Odoo instances from a GitHub repository.
 
 ### DevOps
 
