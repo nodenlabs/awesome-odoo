@@ -115,6 +115,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 ### Community
 
 * [Odoo Community Association (OCA)](https://github.com/OCA) - The main open-source community for Odoo, maintaining hundreds of repositories covering accounting, logistics, manufacturing, integrations, localization, web, and developer tools.
+* [Odoo Community alternatives to Enterprise features](https://puzaricloud.in/blog/odoo-community-alternatives-to-enterprise-features) - Guide that lists what Enterprise adds and the OCA, built-in and paid options for Community.
 
 ### X
 
