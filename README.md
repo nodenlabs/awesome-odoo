@@ -95,6 +95,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [Zenoo RPC](https://github.com/tuanle96/zenoo-rpc) - A modern async Python library for Odoo with type safety, intelligent caching, AI integration, and 600x+ performance improvements.
 * [odoo-central-bank-rates](https://github.com/AllRates-Today/odoo-central-bank-rates) - Official central bank and tax authority exchange rates as a provider for Odoo 17 automatic currency rates and the OCA `currency_rate_update` module.
 * [Kit External ID Check](https://kit.chcbz.net/tools/odoo-external-id-model-scope-review/) - Compares import references with a pasted target registry to flag ambiguous external IDs and model mismatches.
+* [ODXProxy](https://odxproxy.io) - Commercial gateway that gives apps and AI agents one secure JSON-RPC API in front of multiple Odoo instances.
 
 ## Resources
 
