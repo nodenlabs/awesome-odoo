@@ -22,6 +22,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 <!-- * [Human resources](#human-resources) -->
 <!-- * [Communication](#communication) -->
 * [Timesheet](#timesheet)
+* [Mobile](#mobile)
 <!-- * [Marketing](#marketing) -->
 <!-- * [Customization](#customization) -->
 * [Cloud Platform](#cloud-platform)
@@ -72,6 +73,12 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 <!-- ## Marketing -->
 
 <!-- ## Customization -->
+
+### Mobile
+
+* [Odoo mobile apps](https://www.odoo.com/documentation/19.0/applications/general/mobile.html) - Official Odoo apps for iOS and Android, from Odoo S.A.
+* [Go for Odoo](https://odoo.neos-technologies.co.uk) - Native iOS and Android client for Odoo 17–20, Community and Enterprise (commercial, free trial).
+* [odoo-go-modules](https://github.com/newone996/odoo-go-modules) - LGPL-3 modules adding push notifications, browser single sign-on and AI questions to the Go for Odoo app.
 
 ### Cloud Platform
 
