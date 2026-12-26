@@ -16,6 +16,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [AI](#ai)
 * [Website](#website)
 * [Sales](#sales)
+* [Inventory](#inventory)
 <!-- * [Finance](#finances) -->
 <!-- * [Operation](#operation) -->
 <!-- * [Manufacturing](#manufacturing) -->
@@ -54,6 +55,13 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 * [MercadoLibre](https://github.com/ctmil/meli_oerp) - Module synchronize MercadoLibre with Odoo
 * [Tarvyx](https://tarvyx.com/odoo-order-automation) - Reads B2B orders from email, PDF and chat messages and creates them in Odoo as draft quotations for a person to review.
+
+### Inventory
+
+* [stock_inventory_lockdown](https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_inventory_lockdown) - Blocks stock moves into or out of a location during a physical count.
+* [stock_external_inventory_report](https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_external_inventory_report) - Compares counts from a warehouse integration with Odoo stock and lets a manager apply adjustments.
+* [stock_inventory_discrepancy](https://github.com/OCA/stock-logistics-warehouse/tree/19.0/stock_inventory_discrepancy) - Requires approval for inventory adjustments above a discrepancy threshold set per warehouse or location.
+* [odoo-lot-examples](https://github.com/asmisha/odoo-lot-examples) - An offline spreadsheet with worked examples for checking month-end stock by lot and counting labels by pack size.
 
 <!-- ## Finance -->
 
