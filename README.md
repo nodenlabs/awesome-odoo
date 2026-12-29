@@ -55,6 +55,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 * [MercadoLibre](https://github.com/ctmil/meli_oerp) - Module synchronize MercadoLibre with Odoo
 * [Tarvyx](https://tarvyx.com/odoo-order-automation) - Reads B2B orders from email, PDF and chat messages and creates them in Odoo as draft quotations for a person to review.
+* [matheel-odoo](https://github.com/matheel-app/matheel-odoo) - LGPL-3 module for Odoo 17 and 18 that files posted customer invoices and credit notes with Saudi Arabia's ZATCA (Phase 2) through the hosted Matheel API.
 
 <!-- ## Finance -->
 
