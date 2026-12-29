@@ -92,6 +92,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [odoo Module Community](https://github.com/sentilis/awesome-odoo/blob/master/tools/publish.sh) - This script is ideal for a private repository that publishes modules to a public repository for read only.
 * [OpenUpgrade](https://github.com/OCA/OpenUpgrade) - Aims to provide an Open Source upgrade path for Odoo. This is  initiative under the OCA umbrella.
 * [openupgradelib](https://github.com/OCA/openupgradelib) - Library of helpers for Odoo migration scripts.
+* [odoo-conf-check](https://github.com/ulonia/odoo-conf-check) - Zero-dependency MIT CLI (PyPI and npm) to size `odoo.conf` workers and memory bytes, test `dbfilter` regexes against `odoo/http.py` rules, and audit production configs for Odoo 19 and 20.
 
 ### Developers
 
