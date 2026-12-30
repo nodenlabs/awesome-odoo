@@ -44,6 +44,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 ### AI
 - [System Prompt for Version Migration](https://github.com/nodenlabs/odoo-devx/tree/main/odoo-module-migration) - Stop Rewriting Odoo Modules by Hand: A System Prompt for Version Migration.
 - [Odoo + AI agents: real finance cases](https://agentsfinance.io/erps/odoo/) - Claude, MCP servers and n8n on Odoo accounting (collections, withholdings, quarter close), with sources and copyable configs
+- [godoo-mcp-server](https://github.com/godoo-dev/godoo-mcp-server) - MCP server giving AI agents per-user operational access to Odoo 18 and 19.
 
 ### Website
 
@@ -93,6 +94,9 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [OpenUpgrade](https://github.com/OCA/OpenUpgrade) - Aims to provide an Open Source upgrade path for Odoo. This is  initiative under the OCA umbrella.
 * [openupgradelib](https://github.com/OCA/openupgradelib) - Library of helpers for Odoo migration scripts.
 * [odoo-conf-check](https://github.com/ulonia/odoo-conf-check) - Zero-dependency MIT CLI (PyPI and npm) to size `odoo.conf` workers and memory bytes, test `dbfilter` regexes against `odoo/http.py` rules, and audit production configs for Odoo 19 and 20.
+* [godoo-attest](https://github.com/godoo-dev/godoo-attest) - Pure-TypeScript behavioral validation runner for neutralized Odoo replicas.
+* [godoo-rclone](https://github.com/godoo-dev/godoo-rclone) - Go module providing an rclone backend for Odoo 18 and 19 attachments and chatter.
+* [godoo-stateman](https://github.com/godoo-dev/godoo-stateman) - Declarative Odoo state reconciliation tool (plan, apply and drift detection) over JSON-RPC.
 
 ### Developers
 
@@ -104,6 +108,9 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [Zenoo RPC](https://github.com/tuanle96/zenoo-rpc) - A modern async Python library for Odoo with type safety, intelligent caching, AI integration, and 600x+ performance improvements.
 * [odoo-central-bank-rates](https://github.com/AllRates-Today/odoo-central-bank-rates) - Official central bank and tax authority exchange rates as a provider for Odoo 17 automatic currency rates and the OCA `currency_rate_update` module.
 * [Kit External ID Check](https://kit.chcbz.net/tools/odoo-external-id-model-scope-review/) - Compares import references with a pasted target registry to flag ambiguous external IDs and model mismatches.
+* [godoo-py](https://github.com/godoo-dev/godoo-py) - Async Python 3.14+ SDKs for Odoo 18 and 19 (client, introspection and testcontainers).
+* [godoo-sudo](https://github.com/godoo-dev/godoo-sudo) - Managed Odoo RPC impersonation, credential lifecycle and key rotation for TypeScript and Python.
+* [godoo-ts](https://github.com/godoo-dev/godoo-ts) - TypeScript SDKs for Odoo 18 and 19 (client, introspection and testcontainers).
 
 ## Resources
 
