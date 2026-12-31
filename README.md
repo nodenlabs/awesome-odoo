@@ -16,7 +16,7 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [AI](#ai)
 * [Website](#website)
 * [Sales](#sales)
-<!-- * [Finance](#finances) -->
+* [Finance](#finance)
 <!-- * [Operation](#operation) -->
 <!-- * [Manufacturing](#manufacturing) -->
 <!-- * [Human resources](#human-resources) -->
@@ -56,7 +56,11 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [MercadoLibre](https://github.com/ctmil/meli_oerp) - Module synchronize MercadoLibre with Odoo
 * [Tarvyx](https://tarvyx.com/odoo-order-automation) - Reads B2B orders from email, PDF and chat messages and creates them in Odoo as draft quotations for a person to review.
 
-<!-- ## Finance -->
+### Finance
+
+* [Bank File Repair & Check](https://rechnungen.pitufo-holdings.de/en/odoo-camt-mt940-check/) - Checks CAMT.053 and MT940 bank files for wrong balances and missing statements and repairs three common format errors before import. For Odoo 18, 19 and 20 (commercial, self-hosted; tested on Odoo Community on Windows only).
+* [E-Invoice Bulk Check DE](https://rechnungen.pitufo-holdings.de/en/odoo-e-invoice-check/) - Checks the totals and VAT in the XRechnung, ZUGFeRD 2 and Factur-X files attached to vendor bills, without changing them. For Odoo 18, 19 and 20 (commercial, self-hosted; tested on Odoo Community on Windows only).
+* [odoo-central-bank-rates](https://github.com/AllRates-Today/odoo-central-bank-rates) - Official central bank and tax authority exchange rates as a provider for Odoo 17 automatic currency rates and the OCA `currency_rate_update` module.
 
 <!-- ## Operation -->
 
@@ -102,7 +106,6 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 * [Kodoo](https://github.com/chermed/kodoo) - Terminal UI for Odoo
 * [go-odoo](https://github.com/skilld-labs/go-odoo) - Golang wrapper for Odoo API
 * [Zenoo RPC](https://github.com/tuanle96/zenoo-rpc) - A modern async Python library for Odoo with type safety, intelligent caching, AI integration, and 600x+ performance improvements.
-* [odoo-central-bank-rates](https://github.com/AllRates-Today/odoo-central-bank-rates) - Official central bank and tax authority exchange rates as a provider for Odoo 17 automatic currency rates and the OCA `currency_rate_update` module.
 * [Kit External ID Check](https://kit.chcbz.net/tools/odoo-external-id-model-scope-review/) - Compares import references with a pasted target registry to flag ambiguous external IDs and model mismatches.
 
 ## Resources
