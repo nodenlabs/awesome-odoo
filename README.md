@@ -22,9 +22,9 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 <!-- * [Human resources](#human-resources) -->
 <!-- * [Communication](#communication) -->
 * [Timesheet](#timesheet)
-* [Mobile](#mobile)
 <!-- * [Marketing](#marketing) -->
-<!-- * [Customization](#customization) -->
+* [Customization](#customization)
+* [Mobile](#mobile)
 * [Cloud Platform](#cloud-platform)
 * [DevOps](#devops)
 * [Developers](#developers)
@@ -72,7 +72,11 @@ A curated list of awesome Odoo frameworks, libraries and software. Inspired by [
 
 <!-- ## Marketing -->
 
-<!-- ## Customization -->
+### Customization
+
+* [MuK Backend Theme](https://github.com/muk-it/odoo-modules/tree/19.0/muk_web_theme) - LGPL-3 backend theme for Community with a sidebar apps bar and colour settings.
+* [Neos Clean Backend Theme](https://github.com/newone996/odoo-go-modules/tree/19.0/neos_backend_theme) - LGPL-3 backend theme for Odoo 17–20 with a light top bar, app icon menu, accent colour set in Settings and bundled Inter font.
+* [Neos Bold Backend Theme](https://github.com/newone996/odoo-go-modules/tree/19.0/neos_backend_theme_bold) - LGPL-3 add-on to Neos Clean Backend Theme with a split sign-in page, kanban lanes and gradient buttons, for Odoo 17–20.
 
 ### Mobile
 
